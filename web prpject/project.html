@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopLand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- home page -->
+ 
+  <div id="hdiv">
+     <div class="hero">
+        <div class="content">
+            <h1>Welcome to <span>ShopLand</span></h1>
+            <p>Your one-stop shop for shoes, fashion, and more.  
+               Discover exclusive deals and the latest trends today.</p>
+            <span id="shopbutton"  class="btn">Shop Now</span>
+        </div>
+    </div>
+  </div>
+  
+   
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">ShopLand</div>
+    <ul class="nav-links">
+      <li id="home"><a href="#">Home</a></li>
+      <li id="login"><a href="#">Login</a></li>
+      <li id="reg"><a href="#">Register</a></li>
+      <li id="cartli"><a href="#">Cart</a><h5 id="cartb">0</h5></li>
+      <li id="logout"><a href="#">Logout</a></li>
+    </ul>
+  </nav>
+    <!-- register form -->
+    <div class="register-box">
+    <h2>Register</h2>
+    <form>
+      <input id="rinp1" type="text" placeholder="Full Name" required />
+      <input id="rinp2" type="email" placeholder="Email Address" required />
+      <input id="rinp3" type="password" placeholder="Password" required />
+      <input id="rinp4"type="password" placeholder="Confirm Password" required />
+      <button id="rsubmit" type="submit">Register</button>
+    </form>
+  </div>
+
+<!-- login form  -->
+  <div class="login-box">
+    <h2>Login</h2>
+    <form>
+      <input id="linp1" type="text" placeholder="Email or Username" required />
+      <input id="linp2" type="password" placeholder="Password" required />
+      <button id="lsubmit" type="submit">Login</button><br>
+      <p id="invalid"></p>
+      <a href="#" class="forgot-link">Forgot Password?</a>
+    </form>
+  </div>
+
+
+
+
+
+  <!-- Product Section -->
+   <main id="sup">
+  <section class="products">
+    <h2>Top Picks</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img id="pimg1" src="./smartwatch.jpeg" alt="Product 1">
+        <h3 id="m1">Smart Watch</h3>
+        <p id="price1" >59.99</p>
+        <!-- <button id="re1">Remove</button> -->
+        <button class="btn1">Add to cart</button>
+       
+        
+      </div>
+      <div class="product-card">
+        <img id="pimg2" src="./headphones.jpeg" alt="Product 2">
+        <h3 id="m2">Headphones</h3>
+        <p id="price2">39.99</p>
+        <button class="btn2">Add to cart</button>
+        
+      </div>
+      <div class="product-card">
+        <img id="pimg3" src="./sports sohoes.jpeg" alt="Product 3">
+        <h3 id="m3">Sports Shoes</h3>
+        <p id="price3">89.99</p>
+        <button class="btn3">Add to cart</button>
+      </div>
+      <div class="product-card">
+        <img id="pimg4" src="./backpack.jpeg" alt="Product 4">
+        <h3 id="m4" >Backpack</h3>
+        <p id="price4">45.99</p>
+        <button class="btn4">Add to cart</button>
+      </div>
+      <div class="product-card">
+        <img id="pimg5" src="./cameraog.jpeg" alt="Product 5">
+        <h3 id="m5">Camera</h3>
+        <p id="price5">120.00</p>
+        <button class="btn5">Add to cart</button>
+      </div>
+      <div class="product-card">
+        <img id="pimg6" src="./sunglases.jpeg" alt="Product 6">
+        <h3 id="m6">Sunglasses</h3>
+        <p id="price6">25.99</p>
+        <button class="btn6">Add to cart</button>
+      </div>
+      <div class="product-card">
+        <img id="pimg7" src="./sports.jpeg" alt="Product 6">
+        <h3 id="m7">Sports</h3>
+        <p id="price7">25.99</p>
+        <button class="btn7">Add to cart</button>
+      </div>
+      <div class="product-card">
+        <img id="pimg8" src="./travel.jpeg" alt="Product 6">
+        <h3 id="m8">Travel</h3>
+        <p id="price8">25.99</p>
+        <button class="btn8">Add to cart</button>
+      </div>
+    </div> <br>
+    <div class="success-message" id="osf">
+  ✅ Your order placed successfully!
+</div>
+
+    <marquee behavior="scroll" direction="right">exclusive sale flat 50% off on all products</marquee>
+  
+  
+  </section>
+  </main>
+  
+  
+
+ <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">ShopLand</div>
+
+    <div class="footer-links">
+      <a id="f1" href="#">Home</a>
+      <a id="f2" href="#">Login</a>
+      <a id="f3" href="#">Register</a>
+      
+    </div>
+
+    <div class="footer-social">
+      <a id="fb" href="https://www.facebook.com/" target="_blank">Facebook</a>
+      <a id="ig" href="https://www.Instagram.com/" target="_blank">Instagram</a>
+      <a id="tw" href="https://www.Twitter.com/" target="_blank">Twitter</a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; 2025 ShopLand. All rights reserved.</p>
+</footer>
+
+  <!-- <div class="register-box">
+    <h2>Register</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="password" placeholder="Password" required />
+      <input type="password" placeholder="Confirm Password" required />
+      <button type="submit">Register</button>
+    </form>
+  </div> -->
+
+  <!-- cart -->
+<aside  id="aside">
+
+ <div class="cart-bar" id="cartBar">
+  <button id="cartx">X</button>
+  <div class="cart-header">
+    <h2>My Cart</h2>
+  </div>
+  <div id="cart-items">
+    <!-- Example Product -->
+    <div class="product-box1">
+      
+    
+    </div>
+        <div class="product-box2">
+      <p id="cartpro2"></p>
+  
+    </div>
+        <div class="product-box3">
+      <p id="cartpro3"></p>
+      
+    </div>
+        <div class="product-box4">
+      <p id="cartpro4"></p>
+      
+    </div>
+        <div class="product-box5">
+      <p id="cartpro5"></p>
+    
+    </div>
+        <div class="product-box6">
+      <p id="cartpro6"></p>
+  
+    </div>
+        <div class="product-box7">
+      <p id="cartpro7"></p>
+    
+    </div>
+        <div class="product-box8">
+      <p id="cartpro8"></p>
+    
+    </div>
+     
+    <!-- Add more product items below as needed -->
+    
+  </div>
+    <h1 id="total">Total:</h1>
+</div>
+</aside>
+
+<!-- extra box -->
+   
+
+
+</body>
+</html>
+
+
+
+<script src="./project.js"></script>
+<!-- <script src="./projectexp.js"></script>/   -->
+</body>
+</html>
